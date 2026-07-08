@@ -1,0 +1,255 @@
+{
+    "formato": "fixas",
+    "rodadaAtual": 8,
+    "rodadas": [
+        {
+            "rodada": 1,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        6,
+                        7
+                    ],
+                    "placarA": 2,
+                    "placarB": 4
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        8,
+                        2
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 3,
+                    "placarB": 4
+                }
+            ]
+        },
+        {
+            "rodada": 2,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        8,
+                        2
+                    ],
+                    "placarA": 5,
+                    "placarB": 4
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        6,
+                        7
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 5,
+                    "placarB": 4
+                }
+            ]
+        },
+        {
+            "rodada": 3,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 6,
+                    "placarB": 4
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        6,
+                        7
+                    ],
+                    "duplaB": [
+                        8,
+                        2
+                    ],
+                    "placarA": 5,
+                    "placarB": 4
+                }
+            ]
+        },
+        {
+            "rodada": 4,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        6,
+                        7
+                    ],
+                    "duplaB": [
+                        8,
+                        2
+                    ],
+                    "placarA": 5,
+                    "placarB": 4
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 5,
+                    "placarB": 3
+                }
+            ]
+        },
+        {
+            "rodada": 5,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        6,
+                        7
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 6,
+                    "placarB": 4
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        8,
+                        2
+                    ],
+                    "placarA": 6,
+                    "placarB": 6
+                }
+            ]
+        },
+        {
+            "rodada": 6,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        8,
+                        2
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 4,
+                    "placarB": 2
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        6,
+                        7
+                    ],
+                    "placarA": 3,
+                    "placarB": 4
+                }
+            ]
+        },
+        {
+            "rodada": 7,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        6,
+                        7
+                    ],
+                    "placarA": 4,
+                    "placarB": 3
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        8,
+                        2
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 4,
+                    "placarB": 5
+                }
+            ]
+        },
+        {
+            "rodada": 8,
+            "partidas": [
+                {
+                    "quadra": 1,
+                    "duplaA": [
+                        3,
+                        4
+                    ],
+                    "duplaB": [
+                        8,
+                        2
+                    ],
+                    "placarA": 3,
+                    "placarB": 3
+                },
+                {
+                    "quadra": 2,
+                    "duplaA": [
+                        6,
+                        7
+                    ],
+                    "duplaB": [
+                        1,
+                        5
+                    ],
+                    "placarA": 2,
+                    "placarB": 2
+                }
+            ]
+        }
+    ],
+    "torneioFinalizado": true
+}

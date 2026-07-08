@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nome": "Ornstein",
+        "apelido": "Smough",
+        "ativo": true
+    },
+    {
+        "id": 2,
+        "nome": "Manus",
+        "apelido": "Pai do Abismo",
+        "ativo": true
+    },
+    {
+        "id": 3,
+        "nome": "Artorias",
+        "apelido": "o Andarilho do abismo",
+        "ativo": true
+    },
+    {
+        "id": 4,
+        "nome": "Gwyn",
+        "apelido": "Lorde da Luz Solar",
+        "ativo": true
+    },
+    {
+        "id": 5,
+        "nome": "Cavaleiro",
+        "apelido": "Sem Nome",
+        "ativo": true
+    },
+    {
+        "id": 6,
+        "nome": "Midir",
+        "apelido": "Devorador das Trevas",
+        "ativo": true
+    },
+    {
+        "id": 7,
+        "nome": "Orfao",
+        "apelido": "de Kos",
+        "ativo": true
+    },
+    {
+        "id": 8,
+        "nome": "Ludwig",
+        "apelido": "o Enxertado",
+        "ativo": true
+    }
+]
